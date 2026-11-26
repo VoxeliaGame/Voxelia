@@ -1,2 +1,0 @@
-# Voxelia
-Like Minecraft 
